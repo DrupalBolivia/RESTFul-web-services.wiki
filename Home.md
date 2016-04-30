@@ -1,4 +1,4 @@
-# Enlaces de referencia:
+# Enlaces de referencia
 
 Documentación oficial de la comunidad sobre REST  
 https://www.drupal.org/developing/api/8/rest
