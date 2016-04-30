@@ -11,3 +11,6 @@ http://enzolutions.com/articles/2014/12/16/how-to-create-a-rest-resource-in-drup
 
 Un ejemplo de REST con el método POST  
 http://valuebound.com/resources/blog/how-to-create-custom-rest-resources-for-post-methods-drupal-8
+
+Ejemplo Reciente Rest Con Post y uso de drupal console  
+http://valuebound.com/resources/blog/how-to-create-custom-rest-resources-for-post-methods-drupal-8
