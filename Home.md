@@ -14,3 +14,6 @@ http://valuebound.com/resources/blog/how-to-create-custom-rest-resources-for-pos
 
 Ejemplo Reciente Rest Con Post y uso de drupal console  
 http://valuebound.com/resources/blog/how-to-create-custom-rest-resources-for-post-methods-drupal-8
+
+Blog de Dries sobre REST  
+http://buytaert.net/an-overview-of-web-service-solutions-in-drupal-8
