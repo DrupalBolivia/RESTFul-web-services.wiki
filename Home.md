@@ -17,3 +17,6 @@ http://valuebound.com/resources/blog/how-to-create-custom-rest-resources-for-pos
 
 Blog de Dries sobre REST  
 http://buytaert.net/an-overview-of-web-service-solutions-in-drupal-8
+
+Solución a problema: Evitar clase desnormalizadora
+https://www.drupal.org/node/2419825
