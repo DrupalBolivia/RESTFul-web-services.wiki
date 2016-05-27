@@ -20,3 +20,6 @@ http://buytaert.net/an-overview-of-web-service-solutions-in-drupal-8
 
 Solución a problema: Evitar clase desnormalizadora
 https://www.drupal.org/node/2419825
+
+Recurso interezante a revizar para tema de clase desnormalizadora
+https://github.com/RESTful-Drupal/restful
